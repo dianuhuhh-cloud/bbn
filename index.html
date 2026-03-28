@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BITE BY NIGHT — Official Fan Site</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=Teko:wght@300;400;500;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <div class="noise-overlay"></div>
+  <div class="scanlines"></div>
+  <div class="vignette-global"></div>
+
+  <nav id="navbar">
+    <div class="nav-logo">
+      <img src="images/bitebynight.webp" alt="BBN" class="nav-logo-img" />
+      <span class="nav-logo-sep"></span>
+      <span class="nav-logo-text">BBN</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home"       class="nav-link">HOME</a></li>
+      <li><a href="#about"      class="nav-link">ABOUT</a></li>
+      <li><a href="#characters" class="nav-link">KILLERS</a></li>
+      <li><a href="#gameplay"   class="nav-link">GAMEPLAY</a></li>
+      <li><a href="#emotes"     class="nav-link">EMOTES</a></li>
+      <li><a href="#lore"       class="nav-link">LORE</a></li>
+      <li><a href="#news"       class="nav-link">TRANSMISSIONS</a></li>
+      <li><a href="#warning"    class="nav-link nav-warn">⚠ ALERT</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">GAME: UNRELEASED</span>
+    </div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="fog fog-1"></div>
+    <div class="fog fog-2"></div>
+    <div class="fog fog-3"></div>
+    <div class="fog fog-4"></div>
+    <div class="fog fog-5"></div>
+    <div class="hero-vignette"></div>
+    <div class="hero-corner hero-corner--tl"></div>
+    <div class="hero-corner hero-corner--br"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow glitch-text" data-text="[ FIVE NIGHTS AT FREDDY'S × ROBLOX ]">[ FIVE NIGHTS AT FREDDY'S × ROBLOX ]</div>
+
+      <div class="hero-logo-wrap" id="heroLogoWrap">
+        <div class="logo-glow-orb"></div>
+        <img src="images/bitebynight.webp" alt="Bite By Night" class="hero-logo-img" id="heroLogo" />
+        <div class="logo-ring logo-ring--outer"></div>
+        <div class="logo-ring logo-ring--inner"></div>
+      </div>
+
+      <div class="hero-rule">
+        <span class="rule-line"></span>
+        <span class="rule-diamond">◆</span>
+        <span class="rule-line"></span>
+      </div>
+
+      <div class="hero-subtitle">KNOWLEDGE IS CRUCIAL IN THOSE HELLISH LANDS</div>
+      <div class="hero-tagline">AN ASYMMETRICAL HORROR SURVIVAL EXPERIENCE</div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="43">0</span>
+          <span class="stat-label">WIKI PAGES</span>
+        </div>
+        <span class="stat-sep">◆</span>
+        <div class="stat-item">
+          <span class="stat-num" data-target="34">0</span>
+          <span class="stat-label">ACTIVE USERS</span>
+        </div>
+        <span class="stat-sep">◆</span>
+        <div class="stat-item">
+          <span class="stat-num" data-target="3">0</span>
+          <span class="stat-label">LAUNCH KILLERS</span>
+        </div>
+        <span class="stat-sep">◆</span>
+        <div class="stat-item">
+          <span class="stat-num" data-target="49">0</span>
+          <span class="stat-label">K FOLLOWERS</span>
+        </div>
+      </div>
+
+      <div class="hero-cta">
+        <a href="https://www.roblox.com" class="btn-primary" target="_blank">
+          <span class="btn-arrow">▶</span> PLAY GAME
+        </a>
+        <a href="#about" class="btn-secondary">LEARN MORE</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="warning-ticker">
+    <div class="ticker-icon">⚠</div>
+    <div class="ticker-track">
+      <div class="ticker-inner">
+        <span>⚠ BEWARE OF FAKE ROBLOX GAMES &nbsp;•&nbsp; THE REAL BITE BY NIGHT HAS NOT RELEASED YET &nbsp;•&nbsp; DO NOT PAY ROBUX FOR ANY GAME CLAIMING TO BE BBN &nbsp;•&nbsp; THE OFFICIAL GAME WILL BE 100% FREE &nbsp;•&nbsp; REPORT SCAMMERS IMMEDIATELY &nbsp;•&nbsp;&nbsp;</span>
+        <span aria-hidden="true">⚠ BEWARE OF FAKE ROBLOX GAMES &nbsp;•&nbsp; THE REAL BITE BY NIGHT HAS NOT RELEASED YET &nbsp;•&nbsp; DO NOT PAY ROBUX FOR ANY GAME CLAIMING TO BE BBN &nbsp;•&nbsp; THE OFFICIAL GAME WILL BE 100% FREE &nbsp;•&nbsp; REPORT SCAMMERS IMMEDIATELY &nbsp;•&nbsp;&nbsp;</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="about" class="about">
+    <div class="section-ghost-num">01</div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">// 01 — WHAT IS THIS</div>
+        <h2 class="section-title">WELCOME TO THE <span class="accent">HELLISH LANDS</span></h2>
+      </div>
+      <div class="wiki-nav-grid">
+        <a href="https://bite-by-night.fandom.com/wiki/Q%26A" target="_blank" class="wiki-nav-item">
+          <div class="wiki-icon-frame"><img src="images/Qnaicon.webp" alt="Q&A" /></div>
+          <span>Q&amp;A</span>
+        </a>
+        <a href="https://bite-by-night.fandom.com/wiki/FAQ" target="_blank" class="wiki-nav-item">
+          <div class="wiki-icon-frame"><img src="images/Faqicon.webp" alt="FAQ" /></div>
+          <span>FAQ</span>
+        </a>
+        <a href="https://bite-by-night.fandom.com/wiki/Credits" target="_blank" class="wiki-nav-item">
+          <div class="wiki-icon-frame"><img src="images/Creditsicon.webp" alt="Credits" /></div>
+          <span>CREDITS</span>
+        </a>
+        <a href="#characters" class="wiki-nav-item">
+          <div class="wiki-icon-frame"><img src="images/KILLERSicon.webp" alt="Killers" /></div>
+          <span>KILLERS</span>
+        </a>
+        <a href="https://bite-by-night.fandom.com/wiki/Maps" target="_blank" class="wiki-nav-item">
+          <div class="wiki-icon-frame"><img src="images/Mapsicon.webp" alt="Maps" /></div>
+          <span>MAPS</span>
+        </a>
+        <a href="https://bite-by-night.fandom.com/wiki/Store" target="_blank" class="wiki-nav-item">
+          <div class="wiki-icon-frame"><img src="images/Storeicon.webp" alt="Store" /></div>
+          <span>STORE</span>
+        </a>
+        <a href="https://bite-by-night.fandom.com/wiki/Game_Content" target="_blank" class="wiki-nav-item">
+          <div class="wiki-icon-frame"><img src="images/GAMECONTENT.webp" alt="Game Content" /></div>
+          <span>GAME CONTENT</span>
+        </a>
+        <a href="#emotes" class="wiki-nav-item">
+          <div class="wiki-icon-frame"><img src="images/Emotes.webp" alt="Emotes" /></div>
+          <span>EMOTES</span>
+        </a>
+      </div>
+
+      <div class="sticky-note" aria-hidden="true"><span class="sticky-text">springtrap<br>id crack</span></div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-intro">Bite By Night is an unreleased asymmetrical horror game on Roblox built around animatronics from the Five Nights at Freddy's universe, mainline and fan-made both.</p>
+          <p>Directed by <span class="hl">OzelBlox</span> and <span class="hl">BlueRev</span>. Not a typical Roblox game. The lighting, the models, the atmosphere — none of it looks like what the platform usually produces.</p>
+          <p>Inspired by <span class="hl">Dead by Daylight</span>, <span class="hl">Forsaken</span>, and <span class="hl">Pillar Chase 2</span>. One killer. Four survivors. Someone doesn't make it out.</p>
+
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feat-num">I</div>
+              <div>
+                <strong>ASYMMETRICAL HORROR</strong>
+                <p>1 killer against 4 survivors. No safe spaces, no easy round.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feat-num">II</div>
+              <div>
+                <strong>NEXT-GEN ROBLOX</strong>
+                <p>Cinematic lighting, custom models. A visual leap nobody expected.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feat-num">III</div>
+              <div>
+                <strong>COMPLETELY FREE</strong>
+                <p>No Robux required. If it costs money, it's a scam.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-cards">
+          <div class="info-card">
+            <div class="card-label">GAME TYPE</div>
+            <div class="card-val">ASYMMETRICAL SURVIVAL HORROR</div>
+          </div>
+          <div class="info-card">
+            <div class="card-label">PLATFORM</div>
+            <div class="card-val">ROBLOX (PC / MOBILE)</div>
+          </div>
+          <div class="info-card">
+            <div class="card-label">DIRECTORS</div>
+            <div class="card-val">OZELBLOX & BLUEREV</div>
+          </div>
+          <div class="info-card status-card">
+            <div class="card-label">STATUS</div>
+            <div class="card-val red-val">● IN DEVELOPMENT</div>
+          </div>
+          <div class="info-card">
+            <div class="card-label">PRICE</div>
+            <div class="card-val green-val">FREE ON RELEASE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="drip-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,0 L1440,0 L1440,20 Q1400,20 1395,35 Q1390,50 1385,55 Q1380,60 1375,55 Q1370,48 1365,35 Q1360,20 1320,20 Q1280,20 1275,38 Q1270,54 1265,58 Q1260,62 1255,58 Q1250,52 1245,38 Q1240,20 1200,20 Q1150,20 1145,40 Q1140,56 1135,59 Q1130,62 1125,59 Q1120,54 1115,40 Q1110,20 1060,20 Q1010,20 1005,36 Q1000,50 995,54 Q990,58 985,54 Q980,48 975,36 Q970,20 920,20 Q870,20 865,42 Q860,58 855,60 Q850,62 845,60 Q840,56 835,42 Q830,20 780,20 Q730,20 725,33 Q720,46 715,50 Q710,54 705,50 Q700,44 695,33 Q690,20 640,20 Q590,20 585,44 Q580,60 575,62 Q570,64 565,62 Q560,58 555,44 Q550,20 500,20 Q450,20 445,37 Q440,52 435,56 Q430,60 425,56 Q420,50 415,37 Q410,20 360,20 Q310,20 305,41 Q300,57 295,60 Q290,63 285,60 Q280,55 275,41 Q270,20 220,20 Q170,20 165,35 Q160,49 155,53 Q150,57 145,53 Q140,47 135,35 Q130,20 80,20 Q40,20 0,20 Z" fill="#0a0000"/>
+    </svg>
+  </div>
+
+  <section id="characters" class="characters">
+    <div class="section-ghost-num">02</div>
+    <div class="chars-grid-bg"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">// 02 — THE KILLERS</div>
+        <h2 class="section-title">THEY ARE <span class="accent">ALWAYS WATCHING</span></h2>
+        <p class="section-desc">Three killers confirmed for launch. Each a different kind of nightmare.</p>
+      </div>
+
+      <div class="killers-tabs">
+        <button class="killer-tab active" data-killer="springtrap">
+          <span class="tab-num">01</span><span class="tab-name">SPRINGTRAP</span>
+        </button>
+        <button class="killer-tab" data-killer="ennard">
+          <span class="tab-num">02</span><span class="tab-name">ENNARD</span>
+        </button>
+        <button class="killer-tab" data-killer="mimic">
+          <span class="tab-num">03</span><span class="tab-name">THE MIMIC</span>
+        </button>
+      </div>
+
+      <div class="killer-display">
+              <div class="killer-panel active" id="killer-springtrap">
+          <div class="killer-info">
+            <div class="killer-badge">LAUNCH KILLER</div>
+            <h3 class="killer-name">SPRINGTRAP</h3>
+            <div class="killer-origin">Origin: Five Nights at Freddy's 3</div>
+            <p class="killer-desc">A withered animatronic suit with a rotting human corpse inside it. William Afton crawled in to escape his victims' ghosts and the springlocks tore through him. He never left. He's been hunting ever since.</p>
+            <div class="killer-abilities">
+              <div class="ability">
+                <span class="ability-name">🪓 AXE THROW</span>
+                <p>Flings his axe at survivors from range. A hit applies Weakness. He retrieves it after.</p>
+              </div>
+              <div class="ability">
+                <span class="ability-name">🪤 BEAR TRAP</span>
+                <p>Places a hidden trap on the ground. Any survivor who steps on it gets stunned and damaged. 4-second cooldown.</p>
+              </div>
+              <div class="ability">
+                <span class="ability-name">😱 SCREAM</span>
+                <p>Rips his mask open and releases a shockwave that reveals every survivor's location on the map at once.</p>
+              </div>
+              <div class="ability">
+                <span class="ability-name">⚡ CHARGE</span>
+                <p>Sprints forward, grabs a survivor, and hurls them aside.</p>
+              </div>
+            </div>
+          </div>
+          <div class="killer-visual">
+            <div class="killer-img-wrap" data-glow="red">
+              <div class="kv-halo kv-halo--red"></div>
+              <img src="images/Springtrap.webp" alt="Springtrap" class="killer-render killer-render--springtrap" />
+              <div class="killer-ground-fog"></div>
+              <div class="kv-corner kv-corner--tl"></div>
+              <div class="kv-corner kv-corner--br"></div>
+              <div class="kv-id">ST-001 / LAUNCH</div>
+            </div>
+          </div>
+        </div>
+
+              <div class="killer-panel" id="killer-ennard">
+          <div class="killer-info">
+            <div class="killer-badge">LAUNCH KILLER</div>
+            <h3 class="killer-name">ENNARD</h3>
+            <div class="killer-origin">Origin: FNaF Sister Location</div>
+            <p class="killer-desc">Four Funtime animatronics torn apart and rewired into one body. It wears a clown mask because you'd run if you saw what's underneath. Its go-to trick: wearing a dead player's skin and walking back into the group.</p>
+            <div class="killer-abilities">
+              <div class="ability">
+                <span class="ability-name">🕴 HIJACKING</span>
+                <p>Enters a dead player's corpse and walks around in disguise. Slower, but survivors won't know until it's standing next to them.</p>
+              </div>
+              <div class="ability">
+                <span class="ability-name">👁 MANY EYES</span>
+                <p>Eyes scattered across its body cover multiple angles. Survivors have a much smaller blind spot against it.</p>
+              </div>
+            </div>
+          </div>
+          <div class="killer-visual">
+            <div class="killer-img-wrap" data-glow="purple">
+              <div class="kv-halo kv-halo--purple"></div>
+              <img src="images/Ennard.webp" alt="Ennard" class="killer-render killer-render--ennard" />
+              <div class="killer-ground-fog"></div>
+              <div class="kv-corner kv-corner--tl"></div>
+              <div class="kv-corner kv-corner--br"></div>
+              <div class="kv-id">EN-002 / LAUNCH</div>
+            </div>
+          </div>
+        </div>
+
+              <div class="killer-panel" id="killer-mimic">
+          <div class="killer-info">
+            <div class="killer-badge">LAUNCH KILLER</div>
+            <h3 class="killer-name">THE MIMIC</h3>
+            <div class="killer-origin">Origin: Security Breach: Ruin</div>
+            <p class="killer-desc">It watches and it copies. Movements, sounds, habits. By the time you figure out something is wrong, it's already standing next to someone on your team.</p>
+            <div class="killer-abilities">
+              <div class="ability">
+                <span class="ability-name">🎭 MIMICRY</span>
+                <p>Details pending release. The Mimic keeps its own secrets.</p>
+              </div>
+            </div>
+            <div class="mimic-redacted">
+              <span class="flicker-text">[ FURTHER DATA REDACTED ]</span>
+            </div>
+          </div>
+          <div class="killer-visual">
+            <div class="killer-img-wrap" data-glow="white">
+              <div class="kv-halo kv-halo--white"></div>
+              <img src="images/TheMimic.webp" alt="The Mimic" class="killer-render" />
+              <div class="killer-ground-fog"></div>
+              <div class="kv-corner kv-corner--tl"></div>
+              <div class="kv-corner kv-corner--br"></div>
+              <div class="kv-id">MM-003 / LAUNCH</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="future-killers">
+        <div class="future-header">
+          <span>FUTURE THREATS</span>
+          <span class="future-header-sub">CONFIRMED OR RUMORED</span>
+        </div>
+        <div class="future-grid">
+          <div class="future-card fc--confirmed">
+            <span class="fc-status">✓ CONFIRMED</span>
+            <span class="fc-name">MARIONETTE</span>
+          </div>
+          <div class="future-card fc--rumored">
+            <span class="fc-status">? POSSIBLE</span>
+            <span class="fc-name">VANNY</span>
+          </div>
+          <div class="future-card fc--rumored">
+            <span class="fc-status">? POSSIBLE</span>
+            <span class="fc-name">IGNITED BONNIE</span>
+          </div>
+          <div class="future-card fc--rumored">
+            <span class="fc-status">? POSSIBLE</span>
+            <span class="fc-name">DREADYBEAR</span>
+          </div>
+          <div class="future-card fc--locked">
+            <span class="fc-status">🔒 ???</span>
+            <span class="fc-name">UNKNOWN</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gameplay" class="gameplay">
+    <div class="section-ghost-num">03</div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">// 03 — HOW TO PLAY</div>
+        <h2 class="section-title">SURVIVE OR <span class="accent">DIE TRYING</span></h2>
+      </div>
+
+      <div class="gameplay-split">
+        <div class="role-card killer-role">
+          <div class="role-bg-letter">K</div>
+          <div class="role-icon-wrap">💀</div>
+          <h3 class="role-title">THE KILLER</h3>
+          <div class="role-goal">ELIMINATE ALL SURVIVORS</div>
+          <ul class="role-list">
+            <li>Hunt down all 4 survivors before time runs out</li>
+            <li>Use unique abilities to corner and kill</li>
+            <li>Set traps, work the terrain, create panic</li>
+            <li>Each kill has a unique execution animation</li>
+          </ul>
+        </div>
+
+        <div class="vs-emblem">
+          <div class="vs-ring vs-ring--outer"></div>
+          <div class="vs-ring vs-ring--inner"></div>
+          <span class="vs-text">VS</span>
+        </div>
+
+        <div class="role-card survivor-role">
+          <div class="role-bg-letter">S</div>
+          <div class="role-icon-wrap">🏃</div>
+          <h3 class="role-title">THE SURVIVORS</h3>
+          <div class="role-goal">ESCAPE WITH YOUR LIFE</div>
+          <ul class="role-list">
+            <li>4 players working against a single killer</li>
+            <li>Each class has its own tools and role</li>
+            <li>Heal teammates, stun the killer, or run</li>
+            <li>Complete map objectives while staying alive</li>
+          </ul>
+          <div class="survivor-classes">
+            <span class="class-tag">👤 CUSTOMER</span>
+            <span class="class-tag">⚔ FIGHTER</span>
+            <span class="class-tag">💊 HEALER</span>
+            <span class="class-tag">🔒 SECURITY GUARD</span>
+            <span class="class-tag">+ MORE</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gameplay-classes">
+        <div class="class-card">
+          <div class="class-num">I</div>
+          <div class="class-name">CUSTOMER</div>
+          <p>The default survivor. No special kit, just raw survival instinct and whatever's in reach.</p>
+        </div>
+        <div class="class-card">
+          <div class="class-num">II</div>
+          <div class="class-name">FIGHTER</div>
+          <p>Carries a fire axe and takes the fight back to the killer. High risk and potentially high reward.</p>
+        </div>
+        <div class="class-card">
+          <div class="class-num">III</div>
+          <div class="class-name">HEALER</div>
+          <p>Keeps the team standing long enough to escape. One bad chase without a healer ends the round.</p>
+        </div>
+        <div class="class-card">
+          <div class="class-num">IV</div>
+          <div class="class-name">SECURITY GUARD</div>
+          <p>Armed with a taser. Stuns the killer and buys the team critical seconds to regroup and run.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="emotes" class="emotes">
+    <div class="section-ghost-num">04</div>
+    <div class="emotes-bg-pattern"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">// 04 — EMOTES</div>
+        <h2 class="section-title">DANCE WHILE <span class="accent">THEY HUNT YOU</span></h2>
+        <p class="section-desc">Equip emotes to taunt, celebrate, and react mid-match. Each one sourced from something real.</p>
+      </div>
+
+      <div class="emotes-tabs">
+        <button class="emote-tab active" data-filter="killer">KILLER ONLY</button>
+        <button class="emote-tab" data-filter="survivor">SURVIVOR ONLY</button>
+        <button class="emote-tab" data-filter="mixed">MIXED</button>
+      </div>
+
+      <div class="emotes-grid">
+        <div class="emote-card" data-category="killer">
+          <div class="emote-screen">
+            <div class="emote-photo-frame">
+              <div class="emote-photo-placeholder ep--springtrap">
+                <span class="ep-char">ST</span>
+                <div class="ep-scan"></div>
+              </div>
+            </div>
+            <div class="emote-scanline"></div>
+            <div class="emote-corner ec--tl"></div>
+            <div class="emote-corner ec--br"></div>
+          </div>
+          <div class="emote-info">
+            <span class="emote-name">GETTING STURDY</span>
+            <span class="emote-type type-killer">KILLER</span>
+          </div>
+          <div class="emote-source">Based on Trol3D's Springtrap dance</div>
+        </div>
+
+        <div class="emote-card" data-category="survivor">
+          <div class="emote-screen">
+            <div class="emote-photo-frame">
+              <div class="emote-photo-placeholder ep--survivor">
+                <span class="ep-char">SV</span>
+                <div class="ep-scan"></div>
+              </div>
+            </div>
+            <div class="emote-scanline"></div>
+            <div class="emote-corner ec--tl"></div>
+            <div class="emote-corner ec--br"></div>
+          </div>
+          <div class="emote-info">
+            <span class="emote-name">BURGER KING</span>
+            <span class="emote-type type-survivor">SURVIVOR</span>
+          </div>
+          <div class="emote-source">Based on keyosheee's dance</div>
+        </div>
+
+        <div class="emote-card" data-category="survivor">
+          <div class="emote-screen">
+            <div class="emote-photo-frame">
+              <div class="emote-photo-placeholder ep--static">
+                <span class="ep-char">ST</span>
+                <div class="ep-scan"></div>
+              </div>
+            </div>
+            <div class="emote-scanline"></div>
+            <div class="emote-corner ec--tl"></div>
+            <div class="emote-corner ec--br"></div>
+          </div>
+          <div class="emote-info">
+            <span class="emote-name">STATIC</span>
+            <span class="emote-type type-survivor">SURVIVOR</span>
+          </div>
+          <div class="emote-source">Based on "Static" by FLAVOR FOLEY</div>
+        </div>
+
+        <div class="emote-card" data-category="survivor">
+          <div class="emote-screen">
+            <div class="emote-photo-frame">
+              <div class="emote-photo-placeholder ep--mystery">
+                <span class="ep-char">?</span>
+                <div class="ep-scan"></div>
+              </div>
+            </div>
+            <div class="emote-scanline"></div>
+            <div class="emote-corner ec--tl"></div>
+            <div class="emote-corner ec--br"></div>
+          </div>
+          <div class="emote-info">
+            <span class="emote-name">I'M A MYSTERY</span>
+            <span class="emote-type type-survivor">SURVIVOR</span>
+          </div>
+          <div class="emote-source">Based on the Fortnite emote</div>
+        </div>
+
+        <div class="emote-card" data-category="survivor">
+          <div class="emote-screen">
+            <div class="emote-photo-frame">
+              <div class="emote-photo-placeholder ep--skeleton">
+                <span class="ep-char">💀</span>
+                <div class="ep-scan"></div>
+              </div>
+            </div>
+            <div class="emote-scanline"></div>
+            <div class="emote-corner ec--tl"></div>
+            <div class="emote-corner ec--br"></div>
+          </div>
+          <div class="emote-info">
+            <span class="emote-name">SKELETON SHIELD</span>
+            <span class="emote-type type-survivor">SURVIVOR</span>
+          </div>
+          <div class="emote-source">Based on Skyrim's skeleton enemies</div>
+        </div>
+
+        <div class="emote-card" data-category="mixed">
+          <div class="emote-screen">
+            <div class="emote-photo-frame">
+              <div class="emote-photo-placeholder ep--freddy">
+                <span class="ep-char">FA</span>
+                <div class="ep-scan"></div>
+              </div>
+            </div>
+            <div class="emote-scanline"></div>
+            <div class="emote-corner ec--tl"></div>
+            <div class="emote-corner ec--br"></div>
+          </div>
+          <div class="emote-info">
+            <span class="emote-name">FINAL ARC</span>
+            <span class="emote-type type-mixed">MIXED</span>
+          </div>
+          <div class="emote-source">Based on SilvaGunner's Freddy dance</div>
+        </div>
+
+        <div class="emote-card" data-category="mixed">
+          <div class="emote-screen">
+            <div class="emote-photo-frame">
+              <div class="emote-photo-placeholder ep--mesmerizer">
+                <span class="ep-char">MZ</span>
+                <div class="ep-scan"></div>
+              </div>
+            </div>
+            <div class="emote-scanline"></div>
+            <div class="emote-corner ec--tl"></div>
+            <div class="emote-corner ec--br"></div>
+          </div>
+          <div class="emote-info">
+            <span class="emote-name">MESMERIZER</span>
+            <span class="emote-type type-mixed">MIXED</span>
+          </div>
+          <div class="emote-source">Based on "Mesmerizer" by 32ki</div>
+        </div>
+
+        <div class="emote-card emote-locked-card" data-category="mixed">
+          <div class="emote-screen emote-screen--locked">
+            <div class="emote-lock-wrap">
+              <div class="emote-lock-icon">🔒</div>
+              <div class="emote-lock-text">COMING SOON</div>
+            </div>
+            <div class="emote-scanline"></div>
+            <div class="emote-corner ec--tl"></div>
+            <div class="emote-corner ec--br"></div>
+          </div>
+          <div class="emote-info">
+            <span class="emote-name">???</span>
+            <span class="emote-type type-mixed">MIXED</span>
+          </div>
+          <div class="emote-source">Details pending release</div>
+        </div>
+      </div>
+
+      <div class="emotes-footer-note">
+        <span>Emote availability and rarities may change before launch. Check the official <a href="https://bite-by-night.fandom.com" target="_blank" class="inline-link">BBN Wiki</a> for updates.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="lore" class="lore">
+    <div class="section-ghost-num">05</div>
+    <div class="lore-ruled-lines"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">// 05 — LORE VAULT</div>
+        <h2 class="section-title">THE TRUTH IS <span class="accent">BURIED DEEP</span></h2>
+        <p class="section-desc">Decades of FNAF history, pieced together. Start reading if you dare.</p>
+      </div>
+
+      <div class="lore-signal-bar">
+        <span class="lsb-label">SIG_LOST</span>
+        <span class="lsb-bars"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span>
+        <span class="lsb-label">CH:04 // REC</span>
+      </div>
+
+      <div class="lore-grid">
+        <div class="lore-entry lore-revealed">
+          <div class="lore-entry-top">
+            <div class="lore-entry-num">ENTRY_001</div>
+            <div class="lore-stamp stamp-green">DECLASSIFIED</div>
+          </div>
+          <div class="lore-title">SPRINGLOCK FAILURE</div>
+          <p>William Afton hid inside the Springbonnie suit to escape the ghosts of his victims. The springlocks triggered. The suit closed around him. He survived long enough to suffer.</p>
+          <div class="lore-source">SOURCE: FNaF 3 / BBN Wiki</div>
+        </div>
+
+        <div class="lore-entry lore-revealed">
+          <div class="lore-entry-top">
+            <div class="lore-entry-num">ENTRY_002</div>
+            <div class="lore-stamp stamp-green">DECLASSIFIED</div>
+          </div>
+          <div class="lore-title">THE SCOOPING ROOM</div>
+          <p>Ennard lured Michael Afton into the scooping room. His insides were removed and replaced with the combined mass of four Funtime units. Ennard wore his body until the skin started rotting from the inside out.</p>
+          <div class="lore-source">SOURCE: FNaF Sister Location / BBN Wiki</div>
+        </div>
+
+        <div class="lore-entry lore-revealed">
+          <div class="lore-entry-top">
+            <div class="lore-entry-num">ENTRY_003</div>
+            <div class="lore-stamp stamp-green">DECLASSIFIED</div>
+          </div>
+          <div class="lore-title">THE MIMIC PROTOCOL</div>
+          <p>An endoskeleton built to imitate. It watched children. It watched animatronics. It watched a killer. Each pass, it got better. Nobody stopped to ask what it was learning toward.</p>
+          <div class="lore-source">SOURCE: Security Breach: Ruin / BBN Wiki</div>
+        </div>
+
+        <div class="lore-entry lore-locked">
+          <div class="lore-entry-top">
+            <div class="lore-entry-num">ENTRY_004</div>
+            <div class="lore-stamp stamp-red">REDACTED</div>
+          </div>
+          <div class="lore-title">[ REDACTED ]</div>
+          <p>██████████ has been confirmed. The link to ██████ is still unknown. The developers have implied there's something deeper underneath all of this.</p>
+          <div class="lore-source">SOURCE: LOCKED — PENDING RELEASE</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="news">
+    <div class="section-ghost-num">06</div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">// 06 — TRANSMISSIONS</div>
+        <h2 class="section-title">LATEST <span class="accent">SIGNALS</span></h2>
+      </div>
+
+      <div class="news-grid">
+        <div class="news-card news-featured">
+          <div class="news-bg-num">01</div>
+          <div class="news-meta">
+            <span class="news-tag tag-confirmed">CONFIRMED</span>
+            <span class="news-date">MAR 2026</span>
+          </div>
+          <h3 class="news-title">MARIONETTE JOINS THE ROSTER</h3>
+          <p>The Puppet has been officially confirmed as a future killer in Bite By Night. The community has been asking for months and now it's locked in.</p>
+          <div class="news-source">Source: BBN Wiki</div>
+        </div>
+
+        <div class="news-card">
+          <div class="news-bg-num">02</div>
+          <div class="news-meta">
+            <span class="news-tag tag-alert">SCAM ALERT</span>
+            <span class="news-date">2026</span>
+          </div>
+          <h3 class="news-title">FAKE BBN GAMES STEALING ROBUX</h3>
+          <p>Multiple fake Roblox games have pulled over 400,000 Robux from players. The real game is free. That's not changing.</p>
+          <div class="news-source">Source: BBN Wiki / Fandom</div>
+        </div>
+
+        <div class="news-card">
+          <div class="news-bg-num">03</div>
+          <div class="news-meta">
+            <span class="news-tag tag-dev">DEV NOTE</span>
+            <span class="news-date">2025</span>
+          </div>
+          <h3 class="news-title">ENNARD'S REVEAL GOES LIVE</h3>
+          <p>OzelBlox dropped Ennard's design and Hijacking ability on Twitter. It became a community favorite within hours of the post going up.</p>
+          <div class="news-source">Source: @OzelBlox / Twitter</div>
+        </div>
+
+        <div class="news-card">
+          <div class="news-bg-num">04</div>
+          <div class="news-meta">
+            <span class="news-tag tag-community">COMMUNITY</span>
+            <span class="news-date">2025</span>
+          </div>
+          <h3 class="news-title">49K INSTAGRAM FOLLOWERS</h3>
+          <p>The official @bitebynightdev account hit close to 50,000 followers before the game even has a release date. Most released games never get there.</p>
+          <div class="news-source">Source: Instagram</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="warning" class="scam-warning">
+    <div class="sw-bg-stripes"></div>
+    <div class="container">
+      <div class="warning-box">
+        <div class="warning-head">
+          <div class="warning-icon-wrap">
+            <span class="warning-icon">⚠</span>
+            <div class="wi-pulse"></div>
+          </div>
+          <h2 class="warning-title">PLEASE READ — SCAM WARNING</h2>
+        </div>
+        <p class="warning-body">Multiple fake games on Roblox are claiming to be Bite By Night. These scammers have collectively stolen <strong>400,000+ Robux</strong> from players who didn't know better.</p>
+        <div class="warning-rules">
+          <div class="rule rule--no">✘ <strong>DO NOT</strong> pay any Robux to access any game claiming to be Bite By Night</div>
+          <div class="rule rule--no">✘ <strong>DO NOT</strong> trust any group claiming to be the official BBN team outside of verified channels</div>
+          <div class="rule rule--yes">✔ <strong>DO</strong> report fake games to Roblox immediately</div>
+          <div class="rule rule--yes">✔ <strong>DO</strong> join the official BBN Discord for verified updates</div>
+          <div class="rule rule--yes">✔ The real game will be <strong>100% FREE</strong> when it launches</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top-rule"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">BITE BY NIGHT</div>
+          <p>An unofficial fan site made for the BBN community. Not affiliated with OzelBlox, BlueRev, or the official dev team.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/bitebynightdev/" target="_blank" class="social-link">
+              <svg class="soc-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="17.5" cy="6.5" r="1.4" fill="currentColor"/>
+              </svg>
+              INSTAGRAM
+            </a>
+            <a href="#" class="social-link">
+              <svg class="soc-svg" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.317 4.37a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 00-.041-.106 13.107 13.107 0 01-1.872-.892.077.077 0 01-.008-.128 10.2 10.2 0 00.372-.292.074.074 0 01.077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 01.078.01c.12.098.246.198.373.292a.077.077 0 01-.006.127 12.299 12.299 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.839 19.839 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+              </svg>
+              DISCORD
+            </a>
+            <a href="https://bite-by-night.fandom.com" target="_blank" class="social-link">
+              <svg class="soc-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 19.5A2.5 2.5 0 016.5 17H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M9 7h7M9 11h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              WIKI
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4>NAVIGATE</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#characters">Killers</a>
+          <a href="#gameplay">Gameplay</a>
+          <a href="#emotes">Emotes</a>
+          <a href="#lore">Lore Vault</a>
+          <a href="#news">Transmissions</a>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4>OFFICIAL</h4>
+          <a href="https://www.instagram.com/bitebynightdev/" target="_blank">Instagram</a>
+          <a href="https://bite-by-night.fandom.com" target="_blank">Fandom Wiki</a>
+          <a href="#warning">Scam Warning</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 BITE BY NIGHT FAN SITE — ALL FNAF CHARACTERS BELONG TO STEEL WOOL STUDIOS & SCOTT CAWTHON</span>
+        <span class="footer-build">BUILD v0.3 — PRE-RELEASE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+800 lines is crazy work im tired
